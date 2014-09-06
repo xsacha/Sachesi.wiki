@@ -1,5 +1,7 @@
 You can build this on any platform that supports Qt 5.2 or higher. However, **Qt 5.3 or higher is recommended** due to bugs in earlier versions.
+
 Known working platforms: Windows, Linux, OSX, BSD, Blackberry 10, Android and iOS.
+
 Known working architectures: x86 and ARM on all platforms.
 
 If you want to use Qt4.8 - Qt 5.2 instead, please checkout v1.4.0.
