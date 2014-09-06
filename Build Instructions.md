@@ -16,6 +16,7 @@ Below are instructions for the primary platforms:
 ## Windows
 
 You can compile this project with either MinGW or MSVC (2010, 2012 and 2013 have been tested).
+
 1. Either install the latest Qt with MinGW from qt-project.org or install Qt and Visual Studio.
 2. Install OpenSSL to C:\OpenSSL. For MinGW, I use: www.wittfella.com/openssl and for MSVC, I use: http://www.npcglib.org/~stathis/blog/precompiled-openssl/
 3. Open Sachesi.pro in QtCreator.
