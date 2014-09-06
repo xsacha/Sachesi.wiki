@@ -9,7 +9,7 @@ If you want to use Qt4.8 - Qt 5.2 instead, please checkout v1.4.0.
 Below are instructions for the primary platforms:
 
 ## Linux (Ubuntu 14.04)
-1. sudo apt-get install qt5-qmake qml-module-qt-labs-settings qml-module-qtquick-controls qml-module-qtquick-dialogs qml-module-qtquick-layouts qml-module-qtquick-window2
+1. sudo apt-get install qt5-qmake qtdeclarative5-settings-plugin qtdeclarative5-controls-plugin qtdeclarative5-dialogs-plugin qtdeclarative5-quicklayouts-plugin qtdeclarative5-window-plugin
 2. In the same directory as Sachesi.pro: qmake && make -j4
 3. ./Sachesi
 
