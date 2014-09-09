@@ -1,4 +1,4 @@
-You can build this on any platform that supports Qt 5.2 or higher.
+You can build this on any platform that **supports Qt 5.2 or higher**.
 Note: To workaround the SpinBox bug in Qt5.2, please uncomment the lines in the SpinBox of VersionUpdate.qml. Or, use Qt5.3+.
 
 Known working platforms: Windows, Linux, OSX, BSD, Blackberry 10, Android and iOS.
