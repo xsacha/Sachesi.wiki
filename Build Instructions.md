@@ -1,13 +1,22 @@
-You can build this on any platform that **supports Qt 5.2 or higher**.
-Note: To workaround the SpinBox bug in Qt5.2, please uncomment the lines in the SpinBox of VersionLookup.qml. Or, use Qt5.3+.
+You can build this on any platform!
 
-Known working platforms: Windows, Linux, OSX, BSD, Blackberry 10, Android and iOS.
+## Prerequisites
+### Qt
+The latest master code of Sachesi requires **Qt 5.2 or higher**.
 
-Known working architectures: x86 and ARM on all platforms.
+If you wish to use an earlier version, you may checkout v1.4.0 which requires Qt 4.8 or higher.
 
-If you want to use Qt4.8 - Qt 5.2 instead, please checkout v1.4.0.
+It is recommended to use Qt 5.3 or higher to avoid earlier bugs. However, if this is not possible, please be mindful of the SpinBox bug in Qt5.2. To workaround the SpinBox bug, please uncomment the lines in the SpinBox of VersionLookup.qml.
 
-Below are instructions for the primary platforms:
+### Platforms
+Windows, Linux, OSX, BSD, Blackberry 10, Android and iOS.
+
+Technically any platform that supports Qt will work. A few I can name off the top of my head: Haiku, Symbian, Meego/Maemo, Sailfish (requires newer gcc), Windows Phone.
+
+### Architectures
+x86 and ARM on all platforms are known to work.
+
+# Build Instructions
 
 ## Linux (Ubuntu 14.04)
 1. sudo apt-get install qt5-qmake qtdeclarative5-settings-plugin qtdeclarative5-controls-plugin qtdeclarative5-dialogs-plugin qtdeclarative5-quicklayouts-plugin qtdeclarative5-window-plugin
