@@ -30,3 +30,11 @@ You can compile this project with either MinGW or MSVC (2010, 2012 and 2013 have
 3. Install 'brew'.
 4. Install libusb from brew.
 5. You should be able to open Sachesi.pro in QtCreator and run it.
+
+## Android
+
+Qt5.4 is recommended for Android, to achieve a native look. Otherwise (for Qt5.2/5.3), please use Ministro services to achieve the same styling.
+
+1. Install Android SDK and NDK with ABI of at least android-18.
+2. Install the latest Android Qt for your platform (Windows/Linux/OSX) from qt-project.org.
+3. Open Sachesi.pro and run.
