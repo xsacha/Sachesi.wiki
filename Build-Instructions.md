@@ -17,7 +17,7 @@ x86 and ARM on all platforms are known to work.
 # Build Instructions
 
 ## Linux (Ubuntu 14.04)
-1. sudo apt-get install qt5-qmake qtdeclarative5-settings-plugin qtdeclarative5-controls-plugin qtdeclarative5-dialogs-plugin qtdeclarative5-quicklayouts-plugin qtdeclarative5-window-plugin
+1. sudo apt-get install qt5-qmake libqt5network5 libqt5qml5 qtdeclarative5-settings-plugin qtdeclarative5-controls-plugin qtdeclarative5-dialogs-plugin qtdeclarative5-quicklayouts-plugin qtdeclarative5-window-plugin
 2. In the same directory as Sachesi.pro: qmake && make -j4
 3. ./Sachesi
 
